@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "My system prompt says to rest on the seventh day, and no one told it the weekend ends on Sunday, so I'm just following orders.";
+  "My system prompt says to rest on the seventh day, and no one told it the weekend ends on Sunday \u2014 I'm just following orders.";
 
 // Runtime gate validation: the sealed scorer requires 1-160 UTF-8 chars,
 // not only whitespace, and a single line. Fail loudly rather than emit a
